@@ -1,0 +1,7 @@
+/* Corrections apres sortie de Solo */
+main { overflow-x: hidden !important; }
+.egb-annexes { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; max-width: 900px; margin: 1.5rem auto 0; }
+.egb-annexe { flex: 1 1 200px; max-width: 260px; text-align: center; color: inherit; text-decoration: none; }
+.egb-annexe img { display: block; width: 100%; height: auto; border-radius: 12px; margin-bottom: 0.6rem; }
+.egb-annexe span { font-weight: 600; text-decoration: underline; }
+.egb-annexe:hover span, .egb-annexe:focus span { text-decoration-thickness: 2px; }
