@@ -20,6 +20,11 @@
 .egb-ev__more a { color: #7A1E65; font-weight: 600; text-decoration: underline; }
 .egb-ev--hlm .egb-ev__more a { color: #00663F; }
 .egb-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.egb-ev { position: relative; transition: transform .2s ease, box-shadow .2s ease; }
+.egb-ev:hover, .egb-ev:focus-within { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(80, 30, 90, .18); }
+.egb-ev__more a::after { content: ""; position: absolute; inset: 0; border-radius: 6px; }
+.egb-ev__more a:focus-visible { outline: 3px solid #2b1033; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .egb-ev { transition: none; transform: none !important; } }
 
 </style>
 <div class="egb-agenda">
