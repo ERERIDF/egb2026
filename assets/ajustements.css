@@ -5,3 +5,7 @@ main { overflow-x: hidden !important; }
 .egb-annexe img { display: block; width: 100%; height: auto; border-radius: 12px; margin-bottom: 0.6rem; }
 .egb-annexe span { font-weight: 600; text-decoration: underline; }
 .egb-annexe:hover span, .egb-annexe:focus span { text-decoration-thickness: 2px; }
+/* Accordeon (page 4 grands sujets) : le script de Solo fixe une hauteur trop courte, qui coupe le bas du contenu */
+.accordion-content.expanded { height: auto !important; overflow: visible !important; }
+/* Fond colore de la rubrique Les syntheses (page Les ressources) */
+#syntheses > div { background-color: #F4E9F3 !important; }
