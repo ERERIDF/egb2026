@@ -8,4 +8,4 @@ main { overflow-x: hidden !important; }
 /* Accordeon (page 4 grands sujets) : le script de Solo fixe une hauteur trop courte, qui coupe le bas du contenu */
 .accordion-content.expanded { height: auto !important; overflow: visible !important; }
 /* Fond colore de la rubrique Les syntheses (page Les ressources) */
-#syntheses > div { background-color: #F4E9F3 !important; }
+#syntheses > div { background-color: #EBDDFB !important; }
