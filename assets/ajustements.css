@@ -15,3 +15,9 @@ main { overflow-x: hidden !important; }
 .egb-ccne__visuel img { display: block; width: 100%; max-width: 340px; height: auto; margin: 0 auto; }
 .egb-ccne__texte { flex: 1 1 340px; text-align: left; }
 .egb-ccne__texte h2 { margin-bottom: 1rem; }
+/* Effet au survol des images cliquables */
+.egb-img-lien { display: block; }
+.egb-cadre-lien, .egb-annexe img, .egb-img-lien--detoure img { transition: transform .2s ease, box-shadow .2s ease, filter .2s ease; }
+.egb-cadre-lien:hover, .egb-annexe:hover img, .egb-annexe:focus-visible img { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(80, 30, 90, .22); }
+.egb-img-lien--detoure:hover img { transform: translateY(-4px); filter: drop-shadow(0 12px 14px rgba(80, 30, 90, .25)); }
+@media (prefers-reduced-motion: reduce) { .egb-cadre-lien, .egb-annexe img, .egb-img-lien--detoure img, .egbv-carte { transition: none !important; transform: none !important; } }
