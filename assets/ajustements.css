@@ -9,6 +9,8 @@ main { overflow-x: hidden !important; }
 .accordion-content.expanded { height: auto !important; overflow: visible !important; }
 /* Fond colore de la rubrique Les syntheses (page Les ressources) */
 #syntheses > div { background-color: #FFE5FF !important; }
+/* Rubrique video un ton plus soutenu, entre le rose pale des syntheses et le rose vif des logos */
+#video-1 #Video { background-color: #FED0FF !important; }
 /* Rapport de synthese du CCNE : couverture a gauche, texte a droite (empiles sur mobile) */
 .egb-ccne { display: flex; flex-wrap: wrap; gap: 3rem; align-items: center; justify-content: center; max-width: 1000px; margin: 0 auto; padding: 0 1.25rem; }
 .egb-ccne__visuel { flex: 1 1 260px; max-width: 360px; }
