@@ -44,3 +44,39 @@ main { overflow-x: hidden !important; }
   .quotes > div:has(img) { order: 1 !important; margin-bottom: 1.5rem; }
   .quotes > div:not(:has(img)) { order: 2 !important; }
 }
+/* Page Pourquoi ces #EGB2026 : chiffres cles et chapitres */
+.pq{font-size:18px;line-height:1.6;color:#0D0D0D;white-space:normal}
+.pq a{color:#C005C6}
+.pq h2{font-size:32px;font-weight:700;line-height:1.2;margin:0 0 1.25rem}
+.pq h3{font-size:26px;font-weight:700;line-height:1.25;margin:0 0 1rem}
+.pq-picto{flex:0 0 52px;width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(90deg,#B973DB,#FDA2AA 55%,#F89675);color:#fff}
+.pq-picto svg{width:26px;height:26px}
+.pq-bloc{padding:64px 20px}
+.pq-in{max-width:1000px;margin:0 auto}
+.pq-etroit{max-width:820px;margin:0 auto}
+.pq-rose{background:#FFE5FF}
+.pq-cartes{display:grid;gap:1.25rem;margin:1.5rem 0 0;padding:0;list-style:none}
+.pq-cartes li{display:flex;flex-direction:column;gap:.9rem;background:#FFE5FF;border-radius:24px;padding:1.4rem 1.4rem 1.5rem}
+.pq-rose .pq-cartes li{background:#fff}
+.pq-c3{grid-template-columns:repeat(3,1fr)}
+.pq-c2{grid-template-columns:repeat(2,1fr)}
+.pq-lignes{list-style:none;margin:1.25rem 0 0;padding:0}
+.pq-lignes li{display:flex;align-items:center;gap:1rem;background:#FFE5FF;border-radius:24px;padding:12px 18px 12px 12px}
+.pq-lignes li+li{margin-top:.6rem}
+.pq-cta{display:inline-block;background:#C005C6;color:#fff!important;border-radius:4px;padding:9px 20px;font-weight:500;text-decoration:none}
+.pq-cta:hover{background:#A100A6}
+/* proposition 2 */
+.pq-chiffres{background:linear-gradient(90deg,#B973DB,#FDA2AA 55%,#F89675);color:#fff;padding:48px 20px}
+.pq-chiffres ul{max-width:1000px;margin:0 auto;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;text-align:center}
+.pq-chiffres strong{display:block;font-size:64px;line-height:1;font-weight:700}
+.pq-chiffres span{display:block;font-size:18px;font-weight:600;margin-top:.5rem}
+.pq-chap{display:grid;grid-template-columns:260px 1fr;gap:3rem;align-items:start}
+.pq-num{display:block;font-size:56px;font-weight:700;line-height:1;color:#C005C6;margin-bottom:.5rem}
+.pq-coches{list-style:none;margin:1rem 0;padding:0}
+.pq-coches li{position:relative;padding-left:2.1rem;margin:.6rem 0}
+.pq-coches li:before{content:"";position:absolute;left:0;top:.35rem;width:1.3rem;height:1.3rem;border-radius:4px;background:#C005C6}
+.pq-coches li:after{content:"";position:absolute;left:.42rem;top:.55rem;width:.45rem;height:.75rem;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+@media (max-width:991.98px){.pq-c3,.pq-c2{grid-template-columns:1fr}.pq-chap{grid-template-columns:1fr;gap:1rem}.pq-chiffres ul{grid-template-columns:1fr}.pq-bloc{padding:32px 16px}}
+
+.pq-cta-titre { font-size: 28px; font-weight: 700; line-height: 1.2; margin: 0 0 1rem; }
+.pq-cta-texte { font-size: 18px; line-height: 1.6; white-space: normal; }
