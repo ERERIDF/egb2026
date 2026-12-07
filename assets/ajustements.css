@@ -262,3 +262,7 @@ main { overflow-x: hidden !important; }
  .ag-vign,.ag-fl{display:none}
 }
 @media (prefers-reduced-motion:reduce){.ag-carte,.ag-bulle,.ag-suite svg{transition:none}.ag-carte:hover,.ag-bulle:hover{transform:none!important}}
+
+/* Mention mesure d'audience (pied de page) */
+.egb-stats { display: block; width: 100%; text-align: center; margin: .35rem 0 0; padding: 0 16px; font-size: 14px; line-height: 1.5; opacity: .85; }
+.egb-stats a { color: inherit !important; text-decoration: underline; }
