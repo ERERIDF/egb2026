@@ -302,7 +302,7 @@ main { overflow-x: hidden !important; }
 @media (prefers-reduced-motion:reduce){.egbs-carte{transition:none}.egbs-carte:hover{transform:none}}
 
 /* Accueil reorganise */
-.hm-sec{padding:56px 20px;background:#fff;color:#0D0D0D}
+.hm-sec{padding:0;background:#fff;color:#0D0D0D}
 #rencontres .hm-sec{padding-top:8px;padding-bottom:24px}
 .hm-nw{white-space:nowrap}
 .hm-sec.hm-rose{background:#FFE5FF}
@@ -362,7 +362,6 @@ main { overflow-x: hidden !important; }
 .hm-renc p{font-size:18px;line-height:1.6;margin:0}
 .hm-renc-btn{flex:0 0 auto}
 @media (max-width:991.98px){
- .hm-sec{padding:40px 16px}
  .hm-h2{font-size:26px}
  .hm-hero h1{font-size:32px}
  .hm-chapo{font-size:17px}
@@ -389,7 +388,7 @@ main { overflow-x: hidden !important; }
 
 /* Accueil v2 */
 .hm-nw{white-space:nowrap}
-.pd{background:#FFE5FF;padding:64px 20px;color:#0D0D0D}
+.pd{background:#FFE5FF;padding:0;color:#0D0D0D}
 .pd-h2{font-size:32px;font-weight:700;line-height:1.2;text-align:center;margin:0 0 1rem}
 .pd-intro{text-align:center;font-size:19px;line-height:1.6;max-width:800px;margin:0 auto 2.25rem}
 .pd-intro em{color:#A100A6;font-style:italic}
@@ -423,7 +422,6 @@ main { overflow-x: hidden !important; }
 .pd-type-fl svg{width:18px;height:18px}
 .pd-type:hover .pd-type-fl{background:#A100A6}
 @media (max-width:991.98px){
- .pd{padding:40px 16px}
  .pd-h2{font-size:26px}
  .pd-intro{font-size:17px;text-align:left}
  .pd-cartes{grid-template-columns:1fr 1fr;gap:1rem}
@@ -440,3 +438,23 @@ main { overflow-x: hidden !important; }
  .pd-q{font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){.pd-carte,.pd-visuel img,.pd-lien svg{transition:none}}
+
+/* Page Comprendre les #EGB2026 : version compacte */
+.pc{color:#0D0D0D;background:#fff}
+.pc-h1{font-size:40px;font-weight:700;line-height:1.15;text-align:center;margin:0 0 1rem}
+.pc-chapo{font-size:20px;line-height:1.6;text-align:center;max-width:820px;margin:0 auto 2.25rem}
+.pc-cartes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.pc-carte{background:#FFE5FF;border-radius:24px;padding:1.5rem 1.5rem 1.6rem}
+.pc-carte .pq-picto{margin-bottom:.9rem}
+.pc-carte h2{font-size:22px;font-weight:700;line-height:1.25;margin:0 0 .4rem}
+.pc-carte p{font-size:17px;line-height:1.55;margin:0}
+.pc-idf{margin-top:1.25rem;border-radius:24px;padding:1.5rem 1.75rem;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.12) inset;border-left:6px solid #C005C6}
+.pc-idf-sur{display:block;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#A100A6;margin-bottom:.35rem}
+.pc-idf p{font-size:18px;line-height:1.6;margin:0}
+@media (max-width:991.98px){.pc-h1{font-size:30px}.pc-chapo{font-size:17px;text-align:left}.pc-cartes{grid-template-columns:1fr;gap:1rem}.pc-carte{padding:1.25rem}.pc-idf{padding:1.25rem}}
+
+.pc>.container,.hm-sec>.container,.pd>.container{max-width:1200px!important}
+@media (max-width:991.98px){.pc>.container,.hm-sec>.container,.pd>.container{max-width:768px!important}}
+@media (max-width:767.98px){.pc>.container,.hm-sec>.container,.pd>.container{max-width:100%!important}}
+.pc a{color:#C005C6!important;text-decoration:underline;text-underline-offset:2px}
+.pc a:hover{color:#A100A6!important}
