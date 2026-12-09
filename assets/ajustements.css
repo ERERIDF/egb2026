@@ -458,3 +458,6 @@ main { overflow-x: hidden !important; }
 @media (max-width:767.98px){.pc>.container,.hm-sec>.container,.pd>.container{max-width:100%!important}}
 .pc a{color:#C005C6!important;text-decoration:underline;text-underline-offset:2px}
 .pc a:hover{color:#A100A6!important}
+
+/* Texte reserve aux lecteurs d'ecran */
+.egb-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
