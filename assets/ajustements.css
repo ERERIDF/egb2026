@@ -402,6 +402,7 @@ main { overflow-x: hidden !important; }
 .pd-corps{display:flex;flex-direction:column;gap:.6rem;padding:1.25rem 1.25rem 1.35rem;flex:1}
 .pd-titre{font-size:21px;font-weight:700;line-height:1.25}
 .pd-q{font-size:15px;line-height:1.45;font-style:italic;color:#444;padding-left:.75rem;border-left:3px solid #FCA7FF}
+.pd-q-sur{display:block;font-style:normal;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#A100A6;margin-bottom:.2rem}
 .pd-res{display:flex;flex-wrap:wrap;gap:.35rem .8rem;margin-top:.2rem}
 .pd-res span{display:inline-flex;align-items:center;gap:.3rem;font-size:14px;font-weight:600;color:#A100A6}
 .pd-res svg{width:17px;height:17px}
