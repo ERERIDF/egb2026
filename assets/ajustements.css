@@ -471,7 +471,7 @@ main { overflow-x: hidden !important; }
 .ct-appel p,.ct-accueil p{margin:0;font-size:16px;line-height:1.5}
 .ct-charte{color:#A100A6!important;font-weight:600;white-space:nowrap}
 .ct-gestes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;flex:0 0 auto}
-.ct-geste{display:flex;align-items:center;gap:.6rem;background:#C005C6;color:#fff!important;border-radius:4px;padding:9px 16px;font-weight:500;font-size:16px;text-decoration:none!important;min-width:230px}
+.ct-btn.ct-geste{display:inline-flex;align-items:center;gap:.6rem;flex:0 0 auto}
 .ct-geste svg{width:20px;height:20px;flex:0 0 20px}
 .ct-geste:hover{background:#A100A6}
 .ct-geste:focus-visible,.ct-btn:focus-visible{outline:3px solid #0D0D0D;outline-offset:2px}
@@ -494,7 +494,7 @@ main { overflow-x: hidden !important; }
 .ch li{margin-bottom:.35rem}
 .ch a{color:#A100A6}
 .ch .ch-maj{color:#666;font-size:14px;margin-top:2.5rem}
-@media (max-width:767.98px){.ct-etapes{grid-template-columns:1fr;gap:.7rem}.ct-gestes{width:100%}.ct-geste{min-width:0}.ct-appel,.ct-accueil{flex-direction:column;align-items:flex-start;padding:1.2rem}}
+@media (max-width:767.98px){.ct-etapes{grid-template-columns:1fr;gap:.7rem}.ct-appel,.ct-accueil{flex-direction:column;align-items:flex-start;padding:1.2rem}}
 
 .ct{scroll-margin-top:96px}
 .ct-relais{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem;margin:2rem 0 0;padding:1rem 0 0;border-top:1px solid #f0e4ef;text-align:left}
