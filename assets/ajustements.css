@@ -475,9 +475,15 @@ main { overflow-x: hidden !important; }
 .ct-geste svg{width:20px;height:20px;flex:0 0 20px}
 .ct-geste:hover{background:#A100A6}
 .ct-geste:focus-visible,.ct-btn:focus-visible{outline:3px solid #0D0D0D;outline-offset:2px}
-.ct-accueil{margin-top:2rem}
-.ct-accueil p{flex:1}
-.ct-picto{flex:0 0 52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(90deg,#B973DB,#FDA2AA 55%,#F89675);color:#fff}
+.ct-accueil{margin:2rem 0 0;padding:1.6rem 1.8rem;background:#fff!important;box-shadow:inset 0 0 0 2px #FCA7FF}
+.ct-accueil-txt{flex:1}
+.ct-accueil h3{font-size:22px;font-weight:700;margin:0 0 .3rem;color:#0D0D0D}
+.ct-guide{scroll-margin-top:96px;background:#FFE5FF;border-radius:24px;padding:1.3rem 1.6rem;margin:0 0 1.5rem;text-align:left}
+.ct-etapes{list-style:none;margin:.4rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.ct-etapes li{display:flex;gap:.7rem;align-items:flex-start;font-size:16px;line-height:1.45}
+.ct-n{flex:0 0 32px;height:32px;border-radius:50%;background:#C005C6;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:16px}
+.ct-guide-note{margin:.9rem 0 0!important;font-size:14px!important;color:#555}
+.ct-picto{flex:0 0 52px;width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(90deg,#B973DB,#FDA2AA 55%,#F89675);color:#fff}
 .ct-picto svg{width:26px;height:26px}
 .ct-btn{flex:0 0 auto;display:inline-block;background:#C005C6;color:#fff!important;border-radius:4px;padding:9px 20px;font-weight:500;font-size:16px;text-decoration:none!important}
 .ct-btn:hover{background:#A100A6}
@@ -488,4 +494,4 @@ main { overflow-x: hidden !important; }
 .ch li{margin-bottom:.35rem}
 .ch a{color:#A100A6}
 .ch .ch-maj{color:#666;font-size:14px;margin-top:2.5rem}
-@media (max-width:767.98px){.ct-gestes{width:100%}.ct-geste{min-width:0}.ct-appel,.ct-accueil{flex-direction:column;align-items:flex-start;padding:1.2rem}}
+@media (max-width:767.98px){.ct-etapes{grid-template-columns:1fr;gap:.7rem}.ct-gestes{width:100%}.ct-geste{min-width:0}.ct-appel,.ct-accueil{flex-direction:column;align-items:flex-start;padding:1.2rem}}
